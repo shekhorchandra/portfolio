@@ -1,71 +1,54 @@
-import { MdArrowOutward, MdCopyright } from "react-icons/md";
+import { MdCopyright, MdEmail, MdLocationOn, MdAccessTime, MdSend } from "react-icons/md";
 import "./styles/Contact.css";
 
 const Contact = () => {
   return (
     <div className="contact-section section-container" id="contact">
-      <div className="contact-container">
-        <h3>Contact</h3>
-        <div className="contact-flex">
-          <div className="contact-box">
-            <h4>Email</h4>
-            <p>
-              <a href="mailto:example@mail.com" data-cursor="disable">
-                example@mail.com
-              </a>
-            </p>
-            <h4>Phone</h4>
-            <p>
-              <a href="tel:+9199999999" data-cursor="disable">
-                +91 99999 99999
-              </a>
-            </p>
-          </div>
-          <div className="contact-box">
-            <h4>Social</h4>
-            <a
-              href="https://github.com"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Github <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.linkedin.com"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Linkedin <MdArrowOutward />
-            </a>
-            <a
-              href="https://x.com"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Twitter <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.instagram.com"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Instagram <MdArrowOutward />
-            </a>
-          </div>
-          <div className="contact-box">
-            <h2>
-              Designed and Developed <br /> by <span>Moncy Yohannan</span>
-            </h2>
-            <h5>
-              <MdCopyright /> 2024
-            </h5>
+      <div className="contact-inner">
+        <div className="contact-left">
+          <div className="contact-small">CONTACT</div>
+          <h1 className="contact-title">Let's work together</h1>
+          <h3 className="contact-sub">Got a project in mind?</h3>
+          <p className="contact-desc">
+            Whether it's a startup MVP, a product revamp, or ongoing development — I'm open to opportunities. Let's build something great together.
+          </p>
+
+          <div className="contact-info-list">
+            <div className="contact-info-item">
+              <MdEmail className="contact-icon" />
+              <a href="mailto:shekhorsaha058@gmail.com">shekhorsaha058@gmail.com</a>
+            </div>
+            <div className="contact-info-item">
+              <MdLocationOn className="contact-icon" />
+              <span>Dhaka, Bangladesh</span>
+            </div>
+            <div className="contact-info-item">
+              <MdAccessTime className="contact-icon" />
+              <span>Mon–Fri, 9AM–6PM (BST)</span>
+            </div>
           </div>
         </div>
+
+        <div className="contact-right">
+          <form className="contact-form" onSubmit={(e) => e.preventDefault()}>
+            <div className="contact-row">
+              <input name="name" placeholder="Your name" className="input name" />
+              <input name="email" placeholder="your@email.com" className="input email" />
+            </div>
+            <input name="subject" placeholder="What's this about?" className="input subject" />
+            <textarea name="message" placeholder="Tell me about your project..." className="input message" rows={6}></textarea>
+
+            <button type="submit" className="send-button">
+              <MdSend className="send-icon" /> Send Message
+            </button>
+          </form>
+        </div>
       </div>
+
+      {/* <div className="contact-footer">
+        <div>Designed and Developed by <span>Shekhor Chandra Saha</span></div>
+        <div className="copyright"> <MdCopyright /> 2026</div>
+      </div> */}
     </div>
   );
 };

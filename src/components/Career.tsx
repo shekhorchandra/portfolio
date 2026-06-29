@@ -15,43 +15,25 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Mobile Application Developer (Internship → Jr. App Developer)</h4>
+                <h5>QBitTech</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>May 2025 – Nov 2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Planned requirements, designed and developed mobile applications, handled API integration, tested and debugged features, and supported deployment and maintenance.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Jr. Mobile Application Developer (Flutter)</h4>
+                <h5>Betopia Group</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>Dec 2025 – Running</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
-              </div>
-              <h3>NOW</h3>
-            </div>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Built responsive Android and iOS apps, wrote clean Dart code, integrated REST APIs and backend services, improved performance, and maintained existing applications with Git and GitHub.
             </p>
           </div>
         </div>

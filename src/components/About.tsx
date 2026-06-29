@@ -6,9 +6,10 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          I'm Shekhor Chandra Saha, a Mobile Application Developer with hands-on experience in Flutter, REST APIs, and Firebase. I'm passionate about building user-friendly mobile applications and solving real-world problems through software development.
+        </p>
+        <p className="para">
+          My interests include cross-platform mobile application development, data engineering, machine learning, deep learning, software quality assurance, and mobile performance optimization.
         </p>
       </div>
     </div>
